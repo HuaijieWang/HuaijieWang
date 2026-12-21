@@ -1,6 +1,6 @@
 # Huaijie Wang · 王怀杰
 
-Ph.D. student in the School of Electronic Engineering at **Xidian University**, advised by [Xinbo Gao](https://faculty.xidian.edu.cn/GXB/zh_CN/index.htm) and [Nannan Wang](https://web.xidian.edu.cn/nnwang/index.html).
+Ph.D. student in the School of Electronic Engineering at **Xidian University**, advised by [Xinbo Gao](https://web.xidian.edu.cn/xbgao/) and [Nannan Wang](https://web.xidian.edu.cn/nnwang/index.html).
 
 [Homepage](https://huaijiewang.github.io/) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?hl=en&user=EedZiLsAAAAJ) &nbsp;·&nbsp; [huaijie_wang@stu.xidian.edu.cn](mailto:huaijie_wang@stu.xidian.edu.cn)
 
