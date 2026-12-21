@@ -14,7 +14,7 @@ I’m looking for research internships in **embodied AI**.
 
 | Code | Paper | Venue |
 | :--- | :--- | :--- |
+| [**SEARS**](https://github.com/HuaijieWang/SEARS) | [Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2611.36074) | arXiv&nbsp;2026 |
 | [**AQPO**](https://github.com/HuaijieWang/AQPO) | [Advantage-Guided Query Policy Optimization for Incremental Vision-Language Object Detection](https://arxiv.org/abs/2612.27992) | **AAAI&nbsp;2027** |
 | [**StPR**](https://github.com/HuaijieWang/StPR) | [Spatiotemporal Preservation and Routing for Exemplar-Free Video Class-Incremental Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b653f34d576d1790481e3797cb740214-Abstract-Conference.html) | **ICLR&nbsp;2026** |
 | [**EKPC**](https://github.com/HuaijieWang/EKPC) | [Elastic Knowledge Preservation and Compensation for Class-Incremental Learning](https://doi.org/10.1007/s11263-026-02820-4) | **IJCV&nbsp;2026** |
-| [**SEARS**](https://github.com/HuaijieWang/SEARS) | [Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2611.36074) | arXiv&nbsp;2026 |
