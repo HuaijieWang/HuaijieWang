@@ -8,8 +8,6 @@ I study **continual learning** for vision and language. My research interests in
 
 I have first-author papers in AAAI, ICLR and IJCV. I’ve also co-authored five papers, three at CCF A conferences (ICML × 2, AAAI) and two in JCR Q1 journals (IEEE TIP, IEEE TCSVT).
 
-I’m looking for research internships in **embodied AI**.
-
 ## First-author papers & code
 
 | Code | Paper | Venue |
